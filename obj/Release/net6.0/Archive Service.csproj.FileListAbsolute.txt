@@ -1,0 +1,13 @@
+C:\Users\sivaramaraju\source\repos\Archive Service\bin\Release\net6.0\appsettings.json
+C:\Users\sivaramaraju\source\repos\Archive Service\bin\Release\net6.0\Archive Service.deps.json
+C:\Users\sivaramaraju\source\repos\Archive Service\bin\Release\net6.0\Archive Service.dll
+C:\Users\sivaramaraju\source\repos\Archive Service\bin\Release\net6.0\Archive Service.pdb
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\Archive Service.csproj.AssemblyReference.cache
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\Archive Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\Archive Service.AssemblyInfoInputs.cache
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\Archive Service.AssemblyInfo.cs
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\Archive Service.csproj.CoreCompileInputs.cache
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\Archive Service.dll
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\refint\Archive Service.dll
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\Archive Service.pdb
+C:\Users\sivaramaraju\source\repos\Archive Service\obj\Release\net6.0\ref\Archive Service.dll
